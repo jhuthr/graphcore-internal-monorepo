@@ -18,5 +18,3 @@ Cross-repo dependencies go through published artifacts: `toast` pins
 `graphcore-distro` and `@graphcore/react` versions, and `graphcore-deploy` pins
 `toast` and `graphcore-services` images by digest. A change spanning repos is
 one pull request per repo, released in dependency order.
-
-AWS tasks use profile `graphcore` and selected Region `us-east-2`.
