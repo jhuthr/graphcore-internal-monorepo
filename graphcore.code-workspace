@@ -1,0 +1,20 @@
+{
+  "folders": [
+    { "path": "graphcore" },
+    { "path": "toast" },
+    { "path": "graphcore-deploy" },
+    { "path": "graphcore-services" },
+    { "path": "graphcore-plugins" },
+    { "path": ".", "name": "workspace" }
+  ],
+  "settings": {
+    "git.autofetch": true,
+    "files.exclude": {
+      "graphcore": true,
+      "toast": true,
+      "graphcore-deploy": true,
+      "graphcore-services": true,
+      "graphcore-plugins": true
+    }
+  }
+}
