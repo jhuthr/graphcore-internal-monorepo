@@ -15,6 +15,16 @@ has no uncommitted changes, and has no local commits the upstream lacks.
 Otherwise it prints `skip` with the reason and leaves the repo untouched; it
 never merges, rebases, or stashes.
 
+## GraphCore venv
+
+`requirements.txt` pins the latest GraphCore release, for running the
+`graphcore` CLI outside any one repo:
+
+```sh
+python3.13 -m venv .venv && .venv/bin/pip install -r requirements.txt
+.venv/bin/graphcore --help
+```
+
 ## VS Code
 
 Open `graphcore.code-workspace` (File > Open Workspace from File). Each repo

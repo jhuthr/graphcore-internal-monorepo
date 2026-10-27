@@ -1,0 +1,2 @@
+# Latest GraphCore release; the distro pins graphcore-kernel and graphcore-agents to the same version.
+graphcore-distro==0.2.3

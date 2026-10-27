@@ -5,4 +5,5 @@
 /graphcore-services/
 /graphcore-plugins/
 
+.venv/
 .DS_Store
