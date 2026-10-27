@@ -1,0 +1,6 @@
+# One graphcore-org repo per line; each is cloned into a directory of the same name.
+graphcore
+toast
+graphcore-deploy
+graphcore-services
+graphcore-plugins

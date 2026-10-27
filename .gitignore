@@ -1,0 +1,8 @@
+# Cloned repos (managed by bootstrap.sh)
+/graphcore/
+/toast/
+/graphcore-deploy/
+/graphcore-services/
+/graphcore-plugins/
+
+.DS_Store
