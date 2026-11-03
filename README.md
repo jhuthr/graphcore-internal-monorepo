@@ -44,7 +44,7 @@ graphcore-org.
 | `graphcore-services/` | Shared infrastructure images (Caddy, Keycloak). |
 | `graphcore-deploy/` | Provider-agnostic deployment config. Pins app and service images by digest. |
 | `graphcore-plugins/` | Claude Code and Codex plugins for GraphCore apps (public). |
-| `cre_project/` | CRE project built on GraphCore (`credemo` app). |
+| `passero-realty/` | Passero Realty built on GraphCore (`credemo` app). |
 
 Repos depend on each other through published package versions and image
 digests, not source paths. To add a repo, append it to `repos.txt` and run
