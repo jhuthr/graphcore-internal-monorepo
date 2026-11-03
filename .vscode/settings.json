@@ -1,0 +1,13 @@
+{
+  // Folder-mode fallback: when the repo root is opened as a plain folder
+  // instead of graphcore.code-workspace, register each cloned repo in Source
+  // Control explicitly. Keep in sync with repos.txt.
+  "git.scanRepositories": [
+    "graphcore",
+    "toast",
+    "graphcore-deploy",
+    "graphcore-services",
+    "graphcore-plugins",
+    "cre_project"
+  ]
+}
