@@ -4,3 +4,4 @@ toast
 graphcore-deploy
 graphcore-services
 graphcore-plugins
+cre_project

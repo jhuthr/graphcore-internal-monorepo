@@ -4,6 +4,7 @@
 /graphcore-deploy/
 /graphcore-services/
 /graphcore-plugins/
+/cre_project/
 
 .venv/
 .DS_Store

@@ -13,6 +13,7 @@ working in it.
 | [`graphcore-services/`](graphcore-services/) | Shared infrastructure images (Caddy, Keycloak). |
 | [`graphcore-deploy/`](graphcore-deploy/) | Deployment config; pins images by digest. |
 | [`graphcore-plugins/`](graphcore-plugins/) | Claude Code and Codex plugins (public repo). |
+| [`cre_project/`](cre_project/) | CRE project built on GraphCore (`credemo` app). |
 
 Cross-repo dependencies go through published artifacts: `toast` pins
 `graphcore-distro` and `@graphcore/react` versions, and `graphcore-deploy` pins
