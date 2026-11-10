@@ -8,6 +8,7 @@
     "graphcore-deploy",
     "graphcore-services",
     "graphcore-plugins",
-    "passero-realty"
+    "passero-realty",
+    "graphcore_v1"
   ]
 }

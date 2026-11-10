@@ -1,7 +1,9 @@
-# One graphcore-org repo per line; each is cloned into a directory of the same name.
+# One repo per line, cloned into a directory of the same name.
+# Bare names are graphcore-org repos; owner/name clones from another owner.
 graphcore
 toast
 graphcore-deploy
 graphcore-services
 graphcore-plugins
 passero-realty
+apassero01/graphcore_v1

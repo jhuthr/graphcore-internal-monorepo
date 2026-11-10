@@ -31,11 +31,13 @@ update() {
   fi
 }
 
-for repo in $(grep -v '^\s*#' repos.txt); do
+for entry in $(grep -v '^\s*#' repos.txt); do
+  case $entry in */*) slug=$entry ;; *) slug=$ORG/$entry ;; esac
+  repo=${entry##*/}
   if [ -d "$repo/.git" ]; then
     update "$repo"
   else
     echo "clone  $repo"
-    gh repo clone "$ORG/$repo" "$repo" -- --quiet
+    gh repo clone "$slug" "$repo" -- --quiet
   fi
 done

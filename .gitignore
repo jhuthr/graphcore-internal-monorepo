@@ -5,6 +5,9 @@
 /graphcore-services/
 /graphcore-plugins/
 /passero-realty/
+/graphcore_v1/
+/graphcore-platform/
+/graphcore-platform-meta/
 
 .venv/
 .DS_Store

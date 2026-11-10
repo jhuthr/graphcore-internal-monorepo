@@ -4,7 +4,8 @@ set -euo pipefail
 
 cd "$(dirname "$0")"
 
-for repo in $(grep -v '^\s*#' repos.txt); do
+for entry in $(grep -v '^\s*#' repos.txt); do
+  repo=${entry##*/}
   if [ ! -d "$repo/.git" ]; then
     printf '%-20s missing (run ./bootstrap.sh)\n' "$repo"
     continue
