@@ -45,7 +45,8 @@ graphcore-org.
 | `graphcore-deploy/` | Provider-agnostic deployment config. Pins app and service images by digest. |
 | `graphcore-plugins/` | Claude Code and Codex plugins for GraphCore apps (public). |
 | `passero-realty/` | Passero Realty built on GraphCore (`credemo` app). |
+| `graphcore_v1/` | Original Django + React GraphCore. Lives at `apassero01/graphcore_v1`, not graphcore-org. |
 
 Repos depend on each other through published package versions and image
-digests, not source paths. To add a repo, append it to `repos.txt` and run
-`./bootstrap.sh`.
+digests, not source paths. To add a repo, append it to `repos.txt` (`owner/name` for a
+repo outside graphcore-org) and run `./bootstrap.sh`.

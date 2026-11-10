@@ -6,6 +6,7 @@
     { "path": "graphcore-services" },
     { "path": "graphcore-plugins" },
     { "path": "passero-realty" },
+    { "path": "graphcore_v1" },
     { "path": ".", "name": "workspace" }
   ],
   "settings": {
@@ -16,7 +17,8 @@
       "graphcore-deploy": true,
       "graphcore-services": true,
       "graphcore-plugins": true,
-      "passero-realty": true
+      "passero-realty": true,
+      "graphcore_v1": true
     }
   }
 }
