@@ -1,4 +1,4 @@
-# Cloned repos (managed by bootstrap.sh)
+# Cloned repos (managed by sync.sh)
 /graphcore/
 /toast/
 /graphcore-deploy/

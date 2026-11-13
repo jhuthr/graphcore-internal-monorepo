@@ -6,14 +6,34 @@ directory as its own independent git repository, on whatever branch you like.
 ```sh
 gh repo clone graphcore-org/graphcore-internal-monorepo
 cd graphcore-internal-monorepo
-./bootstrap.sh   # clone missing repos, fetch and fast-forward existing ones
+./sync.sh        # clone missing repos, fetch and fast-forward existing ones
 ./status.sh      # branch, ahead/behind, dirty count for each repo
 ```
 
-`bootstrap.sh` fast-forwards a repo only when its branch tracks an upstream,
-has no uncommitted changes, and has no local commits the upstream lacks.
-Otherwise it prints `skip` with the reason and leaves the repo untouched; it
-never merges, rebases, or stashes.
+Run `./sync.sh` whenever you want everything current; it is safe to run at any
+time. It first updates this workspace repo and reruns itself, so a changed
+`repos.txt` takes effect in the same run. Then, in parallel for each repo, it:
+
+- clones the repo if it is missing;
+- fetches with `--prune`;
+- fast-forwards the default branch even when another branch is checked out;
+- fast-forwards the checked-out branch when it tracks an upstream, has no
+  uncommitted changes, and has no local commits the upstream lacks;
+- reports branches whose upstream was deleted, usually because the PR merged.
+
+Each line starts with what happened:
+
+| Tag | Meaning |
+|---|---|
+| `clone` | Cloned a missing repo. |
+| `pull` | Fast-forwarded a branch. |
+| `ok` | Checked-out branch is up to date; shows commits waiting to push. |
+| `skip` | Left a branch untouched, with the reason. |
+| `gone` | Branch's upstream was deleted; switch off it or delete it yourself. |
+| `fail` | Fetch or clone failed; the script exits nonzero. |
+
+`sync.sh` never merges, rebases, stashes, switches branches, or deletes
+branches.
 
 ## GraphCore venv
 
@@ -49,4 +69,4 @@ graphcore-org.
 
 Repos depend on each other through published package versions and image
 digests, not source paths. To add a repo, append it to `repos.txt` (`owner/name` for a
-repo outside graphcore-org) and run `./bootstrap.sh`.
+repo outside graphcore-org) and run `./sync.sh`.
