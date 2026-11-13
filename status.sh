@@ -7,7 +7,7 @@ cd "$(dirname "$0")"
 for entry in $(grep -v '^\s*#' repos.txt); do
   repo=${entry##*/}
   if [ ! -d "$repo/.git" ]; then
-    printf '%-20s missing (run ./bootstrap.sh)\n' "$repo"
+    printf '%-20s missing (run ./sync.sh)\n' "$repo"
     continue
   fi
   branch=$(git -C "$repo" branch --show-current)
