@@ -9,6 +9,7 @@
     "graphcore-services",
     "graphcore-plugins",
     "passero-realty",
-    "graphcore_v1"
+    "graphcore_v1",
+    "terminus-estimator-gc"
   ]
 }
