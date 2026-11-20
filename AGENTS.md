@@ -14,6 +14,7 @@ working in it.
 | [`graphcore-deploy/`](graphcore-deploy/) | Deployment config; pins images by digest. |
 | [`graphcore-plugins/`](graphcore-plugins/) | Claude Code and Codex plugins (public repo). |
 | [`passero-realty/`](passero-realty/) | Passero Realty built on GraphCore (`credemo` app). |
+| [`terminus-estimator-gc/`](terminus-estimator-gc/) | Terminus Painting's estimator built on GraphCore (`estimator` app). |
 | [`graphcore_v1/`](graphcore_v1/) | Original Django + React GraphCore (`apassero01/graphcore_v1`). |
 
 Cross-repo dependencies go through published artifacts: `toast` pins

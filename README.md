@@ -65,6 +65,7 @@ graphcore-org.
 | `graphcore-deploy/` | Provider-agnostic deployment config. Pins app and service images by digest. |
 | `graphcore-plugins/` | Claude Code and Codex plugins for GraphCore apps (public). |
 | `passero-realty/` | Passero Realty built on GraphCore (`credemo` app). |
+| `terminus-estimator-gc/` | Terminus Painting's estimator built on GraphCore (`estimator` app). |
 | `graphcore_v1/` | Original Django + React GraphCore. Lives at `apassero01/graphcore_v1`, not graphcore-org. |
 
 Repos depend on each other through published package versions and image

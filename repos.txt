@@ -6,4 +6,5 @@ graphcore-deploy
 graphcore-services
 graphcore-plugins
 passero-realty
+terminus-estimator-gc
 apassero01/graphcore_v1
