@@ -7,6 +7,7 @@
     { "path": "graphcore-plugins" },
     { "path": "passero-realty" },
     { "path": "terminus-estimator-gc" },
+    { "path": "gc-product" },
     { "path": "graphcore_v1" },
     { "path": ".", "name": "workspace" }
   ],
@@ -20,6 +21,7 @@
       "graphcore-plugins": true,
       "passero-realty": true,
       "terminus-estimator-gc": true,
+      "gc-product": true,
       "graphcore_v1": true
     }
   }

@@ -7,4 +7,5 @@ graphcore-services
 graphcore-plugins
 passero-realty
 terminus-estimator-gc
+gc-product
 apassero01/graphcore_v1
